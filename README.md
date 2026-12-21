@@ -43,6 +43,13 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Pillow sizes by bed](pillow-sizes.html)
 - [Home office desk and chair fit](home-office-desk-chair.html)
 - [Patio furniture set sizes](patio-furniture-sizes.html)
+- [Tablecloth and runner sizes](table-linen-sizes.html)
+- [Mirror size over furniture and vanity](mirror-sizes.html)
+- [Pot, pan and bakeware sizes](cookware-bakeware-sizes.html)
+- [Slipcover fit by seating piece](slipcover-fit.html)
+- [Light fixture height by room](light-fixture-height.html)
+- [Storage bins and boxes by size](storage-bin-capacity.html)
+- [Crib, toddler and kids bedding sizes](kids-nursery-bedding.html)
 
 ## Citation
 
