@@ -38,6 +38,11 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Closet and cabinet depth](storage-depth.html)
 - [Bathroom wall heights](bathroom-wall-heights.html)
 - [Curtain panel sizes](curtain-panel-sizes.html)
+- [Bed, mattress and sheet fit](bed-mattress-sheet-fit.html)
+- [Bedroom furniture proportions](bedroom-furniture-proportions.html)
+- [Pillow sizes by bed](pillow-sizes.html)
+- [Home office desk and chair fit](home-office-desk-chair.html)
+- [Patio furniture set sizes](patio-furniture-sizes.html)
 
 ## Citation
 

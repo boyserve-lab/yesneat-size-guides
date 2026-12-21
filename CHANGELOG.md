@@ -3,6 +3,12 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.1.0 — 2026-12-21
+
+- Added five editorial size guides (source type: `editorial_guide`): bed/mattress/sheet fit, bedroom furniture proportions, pillow sizes by bed, home office desk and chair fit, and patio furniture set sizes.
+- Updated the index page and README guide list to include the five new guides.
+- The `category-coverage.csv` dataset is unchanged at 824 rows, verified 2026-12-21.
+
 ## v1.0.0 — 2026-12-21
 
 - Added `data/category-coverage.csv`: 824 storefront collections with `product_count` membership counts, catalog export, verified against the live YesNeat catalog.
