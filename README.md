@@ -56,7 +56,9 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Bath towel, hand towel and mat sizes](bath-towel-mat-sizes.html)
 - [Choosing a fan by room and mount](fan-size-by-room.html)
 - [Futon, sofa bed and daybed dimensions](futon-sofa-bed-daybed.html)
-## Citation
+- [Bed skirt drop length and deck size](bed-skirt-drop-length.html)
+- [Picture frame size and mat opening](picture-frame-mat-opening.html)
+- [Patio furniture cover fit](patio-furniture-cover-fit.html)## Citation
 
 ```
 YesNeat (2026). YesNeat category coverage dataset [dataset].

@@ -3,6 +3,12 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.4.0 — 2026-12-21
+
+- Added three editorial size guides (source type: `editorial_guide`): bed skirt drop length and deck size, picture frame and mat opening for art or prints, and patio furniture cover measurement.
+- Updated the index page and README guide list to include the three new guides.
+- The `category-coverage.csv` dataset is unchanged at 824 rows, verified 2026-12-21.
+
 ## v1.3.0 — 2026-12-21
 
 - Added six editorial size guides (source type: `editorial_guide`): blanket and throw sizing by bed, mattress pad and topper fit, living room tables/ottomans/benches proportions, bath towel and mat sizes, fan choice by room and mount, and futon/sofa-bed/daybed dimensions.
