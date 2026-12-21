@@ -1,2 +1,59 @@
 # yesneat-size-guides
-US home goods sizes in inches: bed frames, duvet inserts, bath mats, rugs, storage.
+
+**YesNeat** is a US-based online home-goods retailer (storefront: https://yesneat.com). This public repository holds YesNeat's machine-readable catalog coverage data and editorial size guides: the categories it carries, the items listed in each collection, and reference sizes for common home goods. Every figure traces back to its source collection or buying guide; no third-party ratings, laboratory tests, or other parties' data are published here.
+
+## Open-data hub
+
+The authoritative dataset catalog, field definitions, citation string and version history live on the storefront:
+
+- Open Data hub: https://yesneat.com/pages/open-data
+- Live agent index: https://yesneat.com/agents.md and https://yesneat.com/llms.txt
+
+## Datasets
+
+| Dataset | File | Answers | Rows | Source type | Last verified |
+| --- | --- | --- | ---: | --- | --- |
+| category-coverage | [`data/category-coverage.csv`](data/category-coverage.csv) | Which categories YesNeat carries, and how many items are listed in each collection. | 824 | Catalog export (storefront collections) | 2026-12-21 |
+
+### Columns
+
+| Column | Meaning |
+| --- | --- |
+| `id` | Stable row identifier (`yn-cat-####`). |
+| `handle` | Collection handle; the storefront URL is built from it. |
+| `title` | Collection title as shown in the storefront. |
+| `product_count` | Items listed in that collection. Collections overlap, so this is a per-collection membership count, **not** a unique SKU total. |
+| `source_type` | `catalog_export` (exported from the live storefront), `editorial_guide` (YesNeat's own buying guidance), or `public_standard` (an outside industry standard; none in this release). |
+| `source_ref` | Where the figure was sourced. |
+| `source_url` | Link back to the source collection or guide. |
+| `last_verified` | Date the row was last checked against the live catalog (YYYY-MM-DD). |
+
+## Editorial size guides
+
+Static, answer-first size references published by YesNeat (source type: `editorial_guide`):
+
+- [Rug sizes, room by room](rug-sizes.html)
+- [Dining table size and chair clearance](dining-table-clearance.html)
+- [Sofa and doorway clearance](sofa-door-clearance.html)
+- [Closet and cabinet depth](storage-depth.html)
+- [Bathroom wall heights](bathroom-wall-heights.html)
+- [Curtain panel sizes](curtain-panel-sizes.html)
+
+## Citation
+
+```
+YesNeat (2026). YesNeat category coverage dataset [dataset].
+https://yesneat.com/pages/open-data, verified 2026-12-21.
+```
+
+Machine-readable citation: [`CITATION.cff`](CITATION.cff). Version history: [`CHANGELOG.md`](CHANGELOG.md).
+
+## Ownership and attribution
+
+- The datasets and size guides in this repository are published by YesNeat. No third-party dataset, review score, or test result from another party is attributed to YesNeat.
+- If a figure here conflicts with a product page on https://yesneat.com, the product page wins.
+- Prices and availability change; this repository is reference metadata, and the product page remains authoritative.
+
+## License and data note
+
+Datasets are provided for reference. Product-level attributes (material, dimensions, pack count) follow each listing. Ratings appear only when at least ten real reviews exist; no ratings, GTINs, or availability claims are invented.
