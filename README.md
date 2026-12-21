@@ -50,7 +50,12 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Light fixture height by room](light-fixture-height.html)
 - [Storage bins and boxes by size](storage-bin-capacity.html)
 - [Crib, toddler and kids bedding sizes](kids-nursery-bedding.html)
-
+- [Blanket and throw sizes by bed](blanket-throw-sizes.html)
+- [Mattress pad and topper fit](mattress-pad-topper-fit.html)
+- [Living room tables, ottomans and benches](living-room-tables-ottomans.html)
+- [Bath towel, hand towel and mat sizes](bath-towel-mat-sizes.html)
+- [Choosing a fan by room and mount](fan-size-by-room.html)
+- [Futon, sofa bed and daybed dimensions](futon-sofa-bed-daybed.html)
 ## Citation
 
 ```

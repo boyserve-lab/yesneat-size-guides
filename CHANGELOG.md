@@ -3,6 +3,12 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.3.0 — 2026-12-21
+
+- Added six editorial size guides (source type: `editorial_guide`): blanket and throw sizing by bed, mattress pad and topper fit, living room tables/ottomans/benches proportions, bath towel and mat sizes, fan choice by room and mount, and futon/sofa-bed/daybed dimensions.
+- Updated the index page and README guide list to include the six new guides.
+- The `category-coverage.csv` dataset is unchanged at 824 rows, verified 2026-12-21.
+
 ## v1.2.0 — 2026-12-21
 
 - Added seven editorial size guides (source type: `editorial_guide`): tablecloth and runner sizing, mirror sizing over furniture and vanity, cookware and bakeware capacity, slipcover fit, light fixture height by room, storage bins and boxes by size, and crib/toddler/kids bedding sizes.
