@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: YesNeat category coverage dataset
+type: dataset
+authors:
+  - name: YesNeat
+    affiliation: TREELEN INTERNATIONAL LIMITED
+identifiers:
+  - type: url
+    value: https://yesneat.com/pages/open-data
+    description: Open-data hub with dataset catalog, field spec and version history
+repository-code: https://github.com/boyserve-lab/yesneat-size-guides
+url: https://yesneat.com/pages/open-data
+version: 1.0.0
+date-released: 2026-12-21
+abstract: >-
+  Catalog coverage for the YesNeat US home-goods storefront: 824 storefront
+  collections with the items listed in each. Product counts are per-collection
+  memberships; collections overlap and are not a unique SKU total.
+keywords:
+  - home goods
+  - furniture
+  - rugs
+  - catalog
+  - dataset
