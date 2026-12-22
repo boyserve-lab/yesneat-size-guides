@@ -58,7 +58,12 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Futon, sofa bed and daybed dimensions](futon-sofa-bed-daybed.html)
 - [Bed skirt drop length and deck size](bed-skirt-drop-length.html)
 - [Picture frame size and mat opening](picture-frame-mat-opening.html)
-- [Patio furniture cover fit](patio-furniture-cover-fit.html)## Citation
+- [Patio furniture cover fit](patio-furniture-cover-fit.html)
+- [Decorative pillow insert and cover sizing](decorative-pillow-insert-cover.html)
+- [Mattress protector vs encasement fit](mattress-protector-encasement-fit.html)
+- [Rug pad sizing by floor and rug](rug-pad-size-by-floor.html)
+
+## Citation
 
 ```
 YesNeat (2026). YesNeat category coverage dataset [dataset].

@@ -3,6 +3,12 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.5.0 — 2026-12-22
+
+- Added three editorial size guides (source type: `editorial_guide`): decorative pillow insert and cover pairing for square, lumbar, body and pouf pillows; mattress protector versus six-sided zippered encasement and depth fit; and rug pad sizing by floor and rug, including hard-floor, carpet and grip-tape cases.
+- Updated the index page and README guide list to include the three new guides.
+- The `category-coverage.csv` dataset is unchanged at 824 rows, verified 2026-12-21.
+
 ## v1.4.0 — 2026-12-21
 
 - Added three editorial size guides (source type: `editorial_guide`): bed skirt drop length and deck size, picture frame and mat opening for art or prints, and patio furniture cover measurement.
