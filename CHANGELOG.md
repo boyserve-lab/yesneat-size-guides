@@ -3,6 +3,11 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.9.0 — 2026-12-30
+
+- Added five more: air mattress sizes, crib sheet sizes, fireplace TV stand sizing, wingback chair slipcover sizing, and cabinet depth for a countertop microwave.
+- 48 guides mirrored, 49 URLs in sitemap.xml.
+
 ## v1.8.0 — 2026-12-30
 
 - Added six more guides: queen comforter size, shower curtain liner sizes, window fan CFM by room, vanity mirror size and height, dining chair clearance behind a table, and space heater wattage.

@@ -75,6 +75,11 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Vanity mirror size and height](vanity-mirror-size-and-height.html)
 - [Dining chair clearance](dining-chair-clearance-behind-table.html)
 - [Space heater wattage](space-heater-wattage-1500w.html)
+- [Air mattress sizes](air-mattress-sizes-twin-full-queen.html)
+- [Crib sheet sizes](crib-sheet-size-guide.html)
+- [Fireplace TV stand sizing](fireplace-tv-stand-sizing.html)
+- [Wingback chair slipcover sizing](wingback-chair-slipcover-sizing.html)
+- [Cabinet depth for a microwave](cabinet-depth-countertop-microwave.html)
 
 ## Citation
 
