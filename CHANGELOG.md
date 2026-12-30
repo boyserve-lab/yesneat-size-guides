@@ -3,6 +3,11 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.8.0 — 2026-12-30
+
+- Added six more guides: queen comforter size, shower curtain liner sizes, window fan CFM by room, vanity mirror size and height, dining chair clearance behind a table, and space heater wattage.
+- Index ItemList and sitemap.xml now cover 43 guides (44 URLs).
+
 ## v1.7.0 — 2026-12-30
 
 - Added three editorial size guides (source type: `editorial_guide`): mattress size chart for Twin, Twin XL, Full, Queen, King and California King with frame and bedding fit; air purifier sizing by room square footage and ceiling height; ceiling fan size by room, including blade span, downrod drop and clearance.

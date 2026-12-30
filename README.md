@@ -69,6 +69,12 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Mattress size chart](mattress-sizes-chart.html)
 - [Air purifier room size](air-purifier-room-size.html)
 - [Ceiling fan size by room](ceiling-fan-size-by-room.html)
+- [Queen comforter size](queen-comforter-size.html)
+- [Shower curtain liner sizes](shower-curtain-liner-sizes.html)
+- [Window fan CFM by room](window-fan-cfm-room-size.html)
+- [Vanity mirror size and height](vanity-mirror-size-and-height.html)
+- [Dining chair clearance](dining-chair-clearance-behind-table.html)
+- [Space heater wattage](space-heater-wattage-1500w.html)
 
 ## Citation
 
