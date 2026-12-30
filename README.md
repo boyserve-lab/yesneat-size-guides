@@ -80,6 +80,10 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Fireplace TV stand sizing](fireplace-tv-stand-sizing.html)
 - [Wingback chair slipcover sizing](wingback-chair-slipcover-sizing.html)
 - [Cabinet depth for a microwave](cabinet-depth-countertop-microwave.html)
+- [Twin vs twin XL](twin-vs-twin-xl-mattress-difference.html)
+- [Queen mattress up the stairs](queen-mattress-up-the-stairs.html)
+- [Bathroom rug sizes](bathroom-rug-sizes-what-fits.html)
+- [Rug for an 8-seat dining table](rug-size-dining-table-8-seats.html)
 
 ## Citation
 

@@ -3,6 +3,11 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.10.0 — 2026-12-30
+
+- Added four more: twin vs twin XL, queen mattress up the stairs, bathroom rug sizes, and the rug size for an 8-seat dining table.
+- 52 guides mirrored, 53 URLs in sitemap.xml.
+
 ## v1.9.0 — 2026-12-30
 
 - Added five more: air mattress sizes, crib sheet sizes, fireplace TV stand sizing, wingback chair slipcover sizing, and cabinet depth for a countertop microwave.
