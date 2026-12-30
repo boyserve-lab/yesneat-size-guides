@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把 setup-*.html 追加到 README 指南清单末尾（幂等）。"""
+"""把尚未出现在 README 清单里的指南页补进去（幂等）。"""
 import os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -8,7 +8,7 @@ p = os.path.join(HERE, "README.md")
 s = open(p, encoding="utf-8").read()
 lines = s.split("\n")
 add = []
-for f in sorted(x for x in os.listdir(HERE) if x.startswith("setup-") and x.endswith(".html")):
+for f in sorted(x for x in os.listdir(HERE) if x.endswith(".html") and x != "index.html"):
     if "(%s)" % f in s:
         continue
     h = open(os.path.join(HERE, f), encoding="utf-8").read()

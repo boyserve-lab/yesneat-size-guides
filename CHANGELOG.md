@@ -3,6 +3,11 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.12.0 — 2026-12-30
+
+- Mirrored 23 material comparison guides (sheets, pillows, towels, mats, liners, baskets, heaters, fans, caddies, brushes, stoves, rug sets, organizers) plus the small-apartment guide.
+- Price rows (Budget / Typical price) are removed on mirror copies; 97 guides mirrored, 98 URLs in sitemap.xml.
+
 ## v1.11.0 — 2026-12-30
 
 - Mirrored all 21 room setup guides (living room, kitchen and dining, bedroom, bathroom, home office, kids and nursery, outdoor), each carrying its own measurements table.
