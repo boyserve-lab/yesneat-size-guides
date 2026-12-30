@@ -3,6 +3,11 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.7.0 — 2026-12-30
+
+- Added three editorial size guides (source type: `editorial_guide`): mattress size chart for Twin, Twin XL, Full, Queen, King and California King with frame and bedding fit; air purifier sizing by room square footage and ceiling height; ceiling fan size by room, including blade span, downrod drop and clearance.
+- Rebuilt the index `ItemList` to 37 guides; `sitemap.xml` now lists 38 URLs.
+
 ## v1.6.0 — 2026-12-30
 
 - Added `sitemap.xml` (35 URLs) and `robots.txt` (explicit allow for GPTBot, PerplexityBot, Google-Extended and ClaudeBot, with the sitemap reference), plus JSON-LD on every page: `WebSite` + `CollectionPage` with a 34-item `ItemList` on the index, `WebPage` + `BreadcrumbList` on each guide.

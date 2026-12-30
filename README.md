@@ -66,6 +66,9 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Trash can and bag sizes](trash-can-and-bag-sizes.html)
 - [Water filter pitcher and faucet fit](water-filter-pitcher-and-faucet-sizes.html)
 - [Wine glass and stemware capacity](wine-glass-and-stemware-capacity.html)
+- [Mattress size chart](mattress-sizes-chart.html)
+- [Air purifier room size](air-purifier-room-size.html)
+- [Ceiling fan size by room](ceiling-fan-size-by-room.html)
 
 ## Citation
 
