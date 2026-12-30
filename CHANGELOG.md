@@ -3,6 +3,11 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.11.0 — 2026-12-30
+
+- Mirrored all 21 room setup guides (living room, kitchen and dining, bedroom, bathroom, home office, kids and nursery, outdoor), each carrying its own measurements table.
+- 73 guides mirrored, 74 URLs in sitemap.xml; the index list and ItemList are generated from the files themselves.
+
 ## v1.10.0 — 2026-12-30
 
 - Added four more: twin vs twin XL, queen mattress up the stairs, bathroom rug sizes, and the rug size for an 8-seat dining table.
