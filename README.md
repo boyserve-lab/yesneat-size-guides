@@ -62,6 +62,10 @@ Static, answer-first size references published by YesNeat (source type: `editori
 - [Decorative pillow insert and cover sizing](decorative-pillow-insert-cover.html)
 - [Mattress protector vs encasement fit](mattress-protector-encasement-fit.html)
 - [Rug pad sizing by floor and rug](rug-pad-size-by-floor.html)
+- [Light bulb base and shape sizes](light-bulb-base-and-shape-sizes.html)
+- [Trash can and bag sizes](trash-can-and-bag-sizes.html)
+- [Water filter pitcher and faucet fit](water-filter-pitcher-and-faucet-sizes.html)
+- [Wine glass and stemware capacity](wine-glass-and-stemware-capacity.html)
 
 ## Citation
 

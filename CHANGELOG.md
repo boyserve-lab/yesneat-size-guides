@@ -3,6 +3,12 @@
 All notable changes to the YesNeat open-data repository are recorded here.
 Dates are UTC; `last_verified` in the datasets uses YYYY-MM-DD.
 
+## v1.6.0 — 2026-12-30
+
+- Added `sitemap.xml` (35 URLs) and `robots.txt` (explicit allow for GPTBot, PerplexityBot, Google-Extended and ClaudeBot, with the sitemap reference), plus JSON-LD on every page: `WebSite` + `CollectionPage` with a 34-item `ItemList` on the index, `WebPage` + `BreadcrumbList` on each guide.
+- Added four editorial size guides (source type: `editorial_guide`): light bulb base and shape sizes (E26/E12/GU10/G24 and A19/A15/T8), trash can and bag sizes, water filter pitcher and faucet fit, and wine glass and stemware capacity.
+- Updated the index page guide list to 34 guides.
+
 ## v1.5.0 — 2026-12-22
 
 - Added three editorial size guides (source type: `editorial_guide`): decorative pillow insert and cover pairing for square, lumbar, body and pouf pillows; mattress protector versus six-sided zippered encasement and depth fit; and rug pad sizing by floor and rug, including hard-floor, carpet and grip-tape cases.
